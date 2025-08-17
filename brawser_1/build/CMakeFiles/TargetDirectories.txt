@@ -1,0 +1,3 @@
+/Users/admin/Desktop/C++/brawser_1/build/CMakeFiles/webBrowser.dir
+/Users/admin/Desktop/C++/brawser_1/build/CMakeFiles/edit_cache.dir
+/Users/admin/Desktop/C++/brawser_1/build/CMakeFiles/rebuild_cache.dir

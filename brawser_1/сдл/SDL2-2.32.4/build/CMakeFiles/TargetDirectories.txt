@@ -1,0 +1,12 @@
+/Users/admin/Downloads/SDL2-2.32.4/build/CMakeFiles/sdl_headers_copy.dir
+/Users/admin/Downloads/SDL2-2.32.4/build/CMakeFiles/SDL2main.dir
+/Users/admin/Downloads/SDL2-2.32.4/build/CMakeFiles/SDL2.dir
+/Users/admin/Downloads/SDL2-2.32.4/build/CMakeFiles/SDL2-static.dir
+/Users/admin/Downloads/SDL2-2.32.4/build/CMakeFiles/SDL2_test.dir
+/Users/admin/Downloads/SDL2-2.32.4/build/CMakeFiles/uninstall.dir
+/Users/admin/Downloads/SDL2-2.32.4/build/CMakeFiles/edit_cache.dir
+/Users/admin/Downloads/SDL2-2.32.4/build/CMakeFiles/rebuild_cache.dir
+/Users/admin/Downloads/SDL2-2.32.4/build/CMakeFiles/list_install_components.dir
+/Users/admin/Downloads/SDL2-2.32.4/build/CMakeFiles/install.dir
+/Users/admin/Downloads/SDL2-2.32.4/build/CMakeFiles/install/local.dir
+/Users/admin/Downloads/SDL2-2.32.4/build/CMakeFiles/install/strip.dir

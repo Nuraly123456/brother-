@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/Users/admin/Desktop/С++/brawser_1/build",
+  "command": "/usr/bin/c++  -I/Users/admin/Desktop/С++/brawser_1/include -isystem /opt/homebrew/Cellar/sdl2/2.32.8/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2_image/2.8.8/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2_ttf/2.24.0/include/SDL2 -isystem /opt/homebrew/opt/freetype/include/freetype2 -std=gnu++17 -arch arm64 -Wall -Wextra -Wshadow -Wformat=2 -Wunused -o CMakeFiles/webBrowser.dir/src/FontManager.cpp.o -c /Users/admin/Desktop/С++/brawser_1/src/FontManager.cpp",
+  "file": "/Users/admin/Desktop/С++/brawser_1/src/FontManager.cpp",
+  "output": "CMakeFiles/webBrowser.dir/src/FontManager.cpp.o"
+},
+{
+  "directory": "/Users/admin/Desktop/С++/brawser_1/build",
+  "command": "/usr/bin/c++  -I/Users/admin/Desktop/С++/brawser_1/include -isystem /opt/homebrew/Cellar/sdl2/2.32.8/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2_image/2.8.8/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2_ttf/2.24.0/include/SDL2 -isystem /opt/homebrew/opt/freetype/include/freetype2 -std=gnu++17 -arch arm64 -Wall -Wextra -Wshadow -Wformat=2 -Wunused -o CMakeFiles/webBrowser.dir/src/HTMLDocument.cpp.o -c /Users/admin/Desktop/С++/brawser_1/src/HTMLDocument.cpp",
+  "file": "/Users/admin/Desktop/С++/brawser_1/src/HTMLDocument.cpp",
+  "output": "CMakeFiles/webBrowser.dir/src/HTMLDocument.cpp.o"
+},
+{
+  "directory": "/Users/admin/Desktop/С++/brawser_1/build",
+  "command": "/usr/bin/c++  -I/Users/admin/Desktop/С++/brawser_1/include -isystem /opt/homebrew/Cellar/sdl2/2.32.8/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2_image/2.8.8/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2_ttf/2.24.0/include/SDL2 -isystem /opt/homebrew/opt/freetype/include/freetype2 -std=gnu++17 -arch arm64 -Wall -Wextra -Wshadow -Wformat=2 -Wunused -o CMakeFiles/webBrowser.dir/src/SmartWindow.cpp.o -c /Users/admin/Desktop/С++/brawser_1/src/SmartWindow.cpp",
+  "file": "/Users/admin/Desktop/С++/brawser_1/src/SmartWindow.cpp",
+  "output": "CMakeFiles/webBrowser.dir/src/SmartWindow.cpp.o"
+},
+{
+  "directory": "/Users/admin/Desktop/С++/brawser_1/build",
+  "command": "/usr/bin/c++  -I/Users/admin/Desktop/С++/brawser_1/include -isystem /opt/homebrew/Cellar/sdl2/2.32.8/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2_image/2.8.8/include/SDL2 -isystem /opt/homebrew/Cellar/sdl2_ttf/2.24.0/include/SDL2 -isystem /opt/homebrew/opt/freetype/include/freetype2 -std=gnu++17 -arch arm64 -Wall -Wextra -Wshadow -Wformat=2 -Wunused -o CMakeFiles/webBrowser.dir/src/main.cpp.o -c /Users/admin/Desktop/С++/brawser_1/src/main.cpp",
+  "file": "/Users/admin/Desktop/С++/brawser_1/src/main.cpp",
+  "output": "CMakeFiles/webBrowser.dir/src/main.cpp.o"
+}
+]
